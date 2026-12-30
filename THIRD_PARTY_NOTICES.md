@@ -1,7 +1,7 @@
 # 오픈소스 고지
 
 ```text
-문서 일괄 변환기는 아래 오픈소스 구성 요소를 사용합니다.
+원클릭 PDF(구 문서 일괄 변환기)는 아래 오픈소스 구성 요소를 사용합니다.
 각 구성 요소의 저작권은 해당 저작권자에게 있으며, 라이선스 표기는 PyPI 등록 정보 기준입니다.
 
 구성 요소              라이선스
@@ -15,6 +15,12 @@ olefile                BSD
                        https://www.decalage.info/python/olefileio
 pywin32                Python Software Foundation License
                        https://github.com/mhammond/pywin32
+Pillow                 MIT-CMU
+                       https://python-pillow.github.io
+pypdf                  BSD-3-Clause
+                       https://github.com/py-pdf/pypdf
+pypdfium2, PDFium      BSD-3-Clause, Apache-2.0 (PDFium 구성 요소별 라이선스 포함)
+                       https://github.com/pypdfium2-team/pypdfium2
 PyInstaller            GPL v2 이상, 패키징한 프로그램의 배포를 허용하는 예외 조항 포함
                        https://pyinstaller.org
 Inno Setup             Inno Setup License
